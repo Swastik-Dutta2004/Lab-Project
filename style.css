@@ -1,0 +1,141 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: url(https://merapathshala.com/Admin/Collage_img/iem.jpg) no-repeat center center/cover;
+  backdrop-filter: blur(10px);
+}
+
+
+.container {
+  background-color: rgba(255, 255, 255, 0.95);
+  padding: 40px 30px;
+  border-radius: 12px;
+  width: 350px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+
+.heading {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.heading h1 {
+  color: #003366;
+  margin-bottom: 5px;
+}
+
+.heading h3 {
+  color: #777;
+  font-size: 14px;
+}
+
+
+.but {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.but button {
+  padding: 10px 20px;
+  border: none;
+  background-color: #e0e0e0;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+  font-weight: bold;
+}
+
+.but button:hover {
+  background-color: #0066cc;
+  color: white;
+}
+
+
+.student {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.student input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  transition: border 0.3s ease;
+}
+
+.student input:focus {
+  border-color: #0066cc;
+  outline: none;
+}
+
+.student select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  transition: border 0.3s ease;
+}
+
+.student select:focus {
+  border-color: #0066cc;
+  outline: none;
+}
+
+.signin{
+  padding: 10px 20px;
+  border: none;
+  background-color: #2a3c94;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+  font-weight: bold;
+}
+button.signin:hover {
+    background-color:blue;
+    color: white;
+    transform: scale(1.05);
+}
+
+.teacher {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.teacher input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  transition: border 0.3s ease;
+}
+
+.student input:focus {
+  border-color: #0066cc;
+  outline: none;
+}
+.teacher select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  transition: border 0.3s ease;
+}
+
+.teacher select:focus {
+  border-color: #0066cc;
+  outline: none;
+}
+
